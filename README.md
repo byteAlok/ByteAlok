@@ -616,7 +616,7 @@ Completed AWS Cloud & DevOps training, covering cloud infrastructure, networking
         <img src="https://img.shields.io/badge/Explore_DevOps_Tools-12634F?style=flat&logo=github&logoColor=white" alt="Explore DevOps Tools"/>
       </a>
     </p>
-
+<!--
 - #### 🐧 System Command Handbook
 
     > Maintaining a command reference for Linux, Shell, Git, Docker, Kubernetes, and SSH. Includes essential commands, practical examples, system administration references, and a Linux Command Handbook.
@@ -636,7 +636,7 @@ Completed AWS Cloud & DevOps training, covering cloud infrastructure, networking
         <img src="https://img.shields.io/badge/Explore_Multi_Cloud_Visual_Notes-56318A?style=flat&logo=github&logoColor=white" alt="Explore Multi-Cloud Notes"/>  
       </a>
     </p>
-
+-->
 ---
 
 ### 💻 Self-Learning & Personal Projects
