@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Alok Maurya
 
-### Full Stack Engineer
+### Cloud & DevOps Engineer
 
-**☁️ Cloud & DevOps Engineer · 🛠️ Hands-on Projects · 🎨 Full Stack Development**
+**☁️ Cloud Infrastructure & Automation · ⚙️ Hands-on Projects · 💻 Full Stack Development**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=65B8FF&center=true&vCenter=true&width=700&height=35&lines=ASP.NET+Core+%7C+C%23;React.js+%7C+Next.js;Amazon+Web+Services+%28AWS%29;DevOps+%7C+CI%2FCD+%7C+Automation" alt="Technology Animation"/>
 
@@ -21,14 +21,6 @@
   <a href="https://aloksde.com">
     <img src="https://img.shields.io/badge/🌐_Portfolio-A11A46?style=flat" alt="Current Portfolio"/>
   </a>
-  <!-- &nbsp;
-  <a href="https://portfolio.aloksde.com">
-    <img src="https://img.shields.io/badge/🗂️_Legacy_Portfolio-184A43?style=flat" alt="Legacy Portfolio"/>
-  </a> -->
-  <!-- &nbsp;
-  <img src="https://img.shields.io/badge/☁️_Cloud-AWS_|_Azure_|_GCP-56318A?style=flat" alt="Cloud Platforms"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/♾️_DevOps-CI%2FCD_|_Automation-172A50?style=flat" alt="DevOps"/> -->
 </p>
 
 </div>
@@ -38,34 +30,34 @@
 ## 🧰 Technology Stack
 
 <table>
-<tr>
-<td width="220"><b>🎨 Frontend</b></td>
-<td>HTML5 · CSS3 · JavaScript · React.js · Next.js · Bootstrap · Tailwind CSS</td>
-</tr>
-<tr>
-<td><b>⚙️ Backend</b></td>
-<td>C# · ASP.NET Core · Entity Framework Core · Node.js · Express.js · REST APIs</td>
-</tr>
-<tr>
-<td><b>🗄️ Databases</b></td>
-<td>Microsoft SQL Server · MySQL · MongoDB</td>
-</tr>
-<tr>
-<td><b>☁️ Cloud & IaC</b></td>
-<td>AWS · Microsoft Azure · GCP · Terraform</td>
-</tr>
-<tr>
-<td><b>♾️ DevOps & Automation</b></td>
-<td>Docker · Kubernetes · Ansible · Jenkins · GitHub Actions · Argo CD · Maven · SonarQube</td>
-</tr>
-<tr>
-<td><b>🚀 Tools & Deployment</b></td>
-<td>Git · GitHub · Linux · Postman · Visual Studio · VS Code</td>
-</tr>
-<tr>
-<td><b>📊 Monitoring</b></td>
-<td>Prometheus · Grafana · Alertmanager · PagerDuty · AWS CloudWatch</td>
-</tr>
+  <tr>
+    <td width="220"><b>🎨 Frontend</b></td>
+    <td>HTML5 · CSS3 · JavaScript · React.js · Next.js · Bootstrap · Tailwind CSS</td>
+  </tr>
+  <tr>
+    <td><b>⚙️ Backend</b></td>
+    <td>C# · ASP.NET Core · Entity Framework Core · Node.js · Express.js · REST APIs</td>
+  </tr>
+  <tr>
+    <td><b>🗄️ Databases</b></td>
+    <td>Microsoft SQL Server · MySQL · MongoDB</td>
+  </tr>
+  <tr>
+    <td><b>☁️ Cloud & IaC</b></td>
+    <td>Amazon Web Services (AWS) · Terraform</td>
+  </tr>
+  <tr>
+    <td><b>🔄 DevOps & CI/CD</b></td>
+    <td>Docker · Kubernetes · Ansible · Jenkins · GitHub Actions · Argo CD · Maven · SonarQube</td>
+  </tr>
+  <tr>
+    <td><b>🛠️ Development Tools</b></td>
+    <td>Git · GitHub · Linux · Postman · Visual Studio · VS Code</td>
+  </tr>
+  <tr>
+    <td><b>📊 Monitoring & Alerting</b></td>
+    <td>Prometheus · Grafana · Alertmanager · PagerDuty · AWS CloudWatch</td>
+  </tr>
 </table>
 
 ---
@@ -78,12 +70,9 @@ My core technologies include **AWS, Linux, Terraform, Docker, Kubernetes, Ansibl
 
 I also have a Full Stack Development background in **C#, ASP.NET Core, React.js, Next.js, and SQL/NoSQL databases**.
 
-- ☁️ Cloud Infrastructure & AWS Services
+- ☁️ AWS Cloud Infrastructure
 - 🏗️ Infrastructure as Code (Terraform)
 - ⚙️ DevOps Automation & CI/CD
-- 🐳 Docker & Kubernetes
-- 🔄 Jenkins, GitHub Actions & Argo CD
-- 🤖 Ansible & Linux Administration
 - 📊 Monitoring & Observability
 
 ---
@@ -103,8 +92,7 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 
 - 🏗️ Terraform
 - ⚙️ Variables & Outputs
-- 📌 Locals
-- 📦 Terraform State
+- 📌 Locals & State Management
 - 🔧 Terraform Provisioners
 
 </td>
@@ -152,14 +140,15 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 
 <table>
 <tr>
-<th align="left">🔨 Build Tools & Automation</th>
+<th align="left">🐧 Linux & Shell</th>
 </tr>
 <tr>
 <td>
 
-- 🐘 Apache Maven
-- 📦 Dependency Management
-- 🔨 Build Automation
+- 🐧 Linux Commands
+- 📁 File & Permission Management
+- 🔑 SSH Authentication
+- ⚙️ Service Management
 
 </td>
 </tr>
@@ -188,14 +177,30 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 
 <table>
 <tr>
+<th align="left">🤖 Configuration Management</th>
+</tr>
+<tr>
+<td>
+
+- 🤖 Ansible
+- 📋 Inventory & Playbooks
+- 🧩 Modules & Roles
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<table>
+<tr>
 <th align="left">🔁 GitOps & Deployment</th>
 </tr>
 <tr>
 <td>
 
 - 🔁 GitOps Workflow
-- 🚀 Argo CD
-- 🔗 GitHub Integration
+- 🚀 Argo CD & GitHub Integration
 - 🔄 Application Synchronization
 
 </td>
@@ -206,34 +211,14 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 
 <table>
 <tr>
-<th align="left">🤖 Configuration Management</th>
+<th align="left">🔨 Build Tools & Automation</th>
 </tr>
 <tr>
 <td>
 
-- 🤖 Ansible
-- 📋 Inventory
-- 📝 Playbooks
-- 🧩 Modules
-- 🎭 Roles
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<table>
-<tr>
-<th align="left">🐧 Linux & Shell</th>
-</tr>
-<tr>
-<td>
-
-- 🐧 Linux Commands
-- 📁 File & Permission Management
-- 🔑 SSH Authentication
-- ⚙️ Service Management
+- 🐘 Apache Maven
+- 📦 Dependency Management
+- 🔨 Build Automation
 
 </td>
 </tr>
@@ -247,10 +232,11 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 </tr>
 <tr>
 <td>
-
-- 🔍 SonarQube
-- 📊 Static Code Analysis
-- 🛡️ Code Quality Inspection
+  
+- 🔍 SonarQube & Code Analysis
+- 🛡️ Code Quality
+- 🔐 Trivy & Image Scanning
+- 🔎 Vulnerability Checks
 
 </td>
 </tr>
@@ -297,15 +283,13 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 
 <table>
 <tr>
-<th align="left">⚖️ Load Balancing & Integration</th>
+<th align="left">🖥️ Compute Services</th>
 </tr>
 <tr>
 <td>
 
-- ⚖️ Application Load Balancer (ALB)
-- 🔀 Network Load Balancer (NLB)
-- 🔌 Amazon API Gateway
-- 📨 Amazon EventBridge
+- 💻 Amazon EC2
+- ⚡ AWS Lambda
 
 </td>
 </tr>
@@ -331,14 +315,14 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 
 <table>
 <tr>
-<th align="left">☸️ Container & Orchestration</th>
+<th align="left">📦 Storage & Databases</th>
 </tr>
 <tr>
 <td>
 
-- ☸️ Amazon EKS
-- 📦 Amazon ECR
-- ⚡ AWS Fargate
+- 🪣 Amazon S3
+- 🗄️ Amazon RDS
+- 📊 Amazon DynamoDB
 
 </td>
 </tr>
@@ -350,30 +334,15 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 
 <table>
 <tr>
-<th align="left">🖥️ Compute</th>
+<th align="left">⚖️ Load Balancing & Integration</th>
 </tr>
 <tr>
 <td>
 
-- 💻 Amazon EC2
-- ⚡ AWS Lambda
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<table>
-<tr>
-<th align="left">📦 Storage & Databases</th>
-</tr>
-<tr>
-<td>
-
-- 🪣 Amazon S3
-- 🗄️ Amazon RDS
-- 📊 Amazon DynamoDB
+- ⚖️ Application Load Balancer (ALB)
+- 🔀 Network Load Balancer (NLB)
+- 🔌 Amazon API Gateway
+- 📨 Amazon EventBridge
 
 </td>
 </tr>
@@ -390,6 +359,7 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 
 - 🔑 AWS IAM
 - 🔒 AWS Secrets Manager
+- ⚙️ Parameter Store
 
 </td>
 </tr>
@@ -407,6 +377,23 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 - 🌐 Amazon Route 53
 - 🚀 Amazon CloudFront
 - 🔗 Custom Domain Configuration
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<table>
+<tr>
+<th align="left">☸️ Container & Orchestration</th>
+</tr>
+<tr>
+<td>
+
+- ☸️ Amazon EKS
+- 📦 Amazon ECR
+- ⚡ AWS Fargate
 
 </td>
 </tr>
@@ -460,7 +447,7 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 
 ---
 
-## 🛠️ Full Stack Development Skills & Technologies
+## 🛠️ Development & Security Practices
 
 <table>
 <tr>
@@ -468,95 +455,46 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 
 <table>
 <tr>
-<th align="left">🎨 Frontend Development</th>
+<th align="left">💻 Full Stack Development</th>
 </tr>
 <tr>
 <td>
 
-- 🌐 HTML5
-- 🎨 CSS3
-- 🟨 JavaScript
-- ⚛️ React
-- ▲ Next.js
-- 🅱️ Bootstrap
-- 🌊 Tailwind CSS
+- 🔗 API Development & Integration
+- 🗄️ Database Integration
+- 🔄 CRUD Operations
+- 🔑 Authentication (JWT, Sessions & Cookies)
+- 🛡️ Authorization (RBAC)
+- 📱 Responsive UI Development
 
 </td>
 </tr>
 </table>
-
-<br/>
-
-<table>
-<tr>
-<th align="left">🗄️ Databases</th>
-</tr>
-<tr>
-<td>
-
-- 🟥 Microsoft SQL Server
-- 🐬 MySQL
-- 🍃 MongoDB
-
-</td>
-</tr>
-</table>
-
-<br/>
 
 </td>
 <td width="50%" valign="top">
 
 <table>
 <tr>
-<th align="left">⚙️ Backend Development</th>
+<th align="left">🔐 Application Security</th>
 </tr>
 <tr>
 <td>
 
-- 💜 C#
-- 🔷 ASP.NET Core MVC
-- 🔷 ASP.NET Core Web API
-- 🧩 Entity Framework Core
-- 🟢 Node.js and Express.js
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<table>
-<tr>
-<th align="left">🔧 Development Tools</th>
-</tr>
-<tr>
-<td>
-
-- 🧡 Git
-- 🐙 GitHub
-- 🚀 Postman
-- 💻 Visual Studio & VS Code
-
-</td>
-</tr>
-</table>
-
-</td>
-</tr>
-</table>
-
-### 🔐 Application Security
-
-- 🔑 Authentication & Authorization
-- 🎟️ JWT, Session-Based & Cookie-Based Authentication
-- 🛡️ Role-Based Access Control (RBAC)
-- 🔒 Password Hashing
-- 🛡️ Web Application Security Practices
-- 🚦 Rate Limiting
+- 🔒 Secure Password Storage
+- 🚦 API Rate Limiting
 - 🍪 Secure Cookie Configuration
-- 📁 File Upload Validation
-- 🔐 Environment Variables & Secrets Management
+- 📁 Secure File Upload Validation
+- 🔐 Environment Variables & Secrets
+- 🛡️ Web Application Security
+
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
 
 ---
 
