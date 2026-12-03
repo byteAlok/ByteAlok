@@ -4,7 +4,7 @@
 
 ### Full Stack Engineer
 
-**🎨 Full Stack Development · 🛠️ Hands-on Projects · ☁️ Exploring Cloud & DevOps**
+**☁️ Cloud & DevOps Engineer · 🛠️ Hands-on Projects · 🎨 Full Stack Development**
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=800&color=65B8FF&center=true&vCenter=true&width=700&height=35&lines=ASP.NET+Core+%7C+C%23;React.js+%7C+Next.js;Amazon+Web+Services+%28AWS%29;DevOps+%7C+CI%2FCD+%7C+Automation" alt="Technology Animation"/>
 
@@ -14,17 +14,17 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/alokmauryaofficial">
+  <a href="https://www.linkedin.com/in/aloksde">
     <img src="https://img.shields.io/badge/💼_LinkedIn-1D3752?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
   <a href="https://aloksde.com">
     <img src="https://img.shields.io/badge/🌐_Portfolio-A11A46?style=flat" alt="Current Portfolio"/>
   </a>
-  &nbsp;
+  <!-- &nbsp;
   <a href="https://portfolio.aloksde.com">
     <img src="https://img.shields.io/badge/🗂️_Legacy_Portfolio-184A43?style=flat" alt="Legacy Portfolio"/>
-  </a>
+  </a> -->
   <!-- &nbsp;
   <img src="https://img.shields.io/badge/☁️_Cloud-AWS_|_Azure_|_GCP-56318A?style=flat" alt="Cloud Platforms"/>
   &nbsp;
@@ -40,7 +40,7 @@
 <table>
 <tr>
 <td width="220"><b>🎨 Frontend</b></td>
-<td>HTML5 · CSS3 · JavaScript · React · Next.js · Bootstrap · Tailwind CSS</td>
+<td>HTML5 · CSS3 · JavaScript · React.js · Next.js · Bootstrap · Tailwind CSS</td>
 </tr>
 <tr>
 <td><b>⚙️ Backend</b></td>
@@ -52,37 +52,39 @@
 </tr>
 <tr>
 <td><b>☁️ Cloud & IaC</b></td>
-<td>AWS · Terraform · Azure App Service</td>
+<td>AWS · Microsoft Azure · GCP · Terraform</td>
+</tr>
+<tr>
+<td><b>♾️ DevOps & Automation</b></td>
+<td>Docker · Kubernetes · Ansible · Jenkins · GitHub Actions · Argo CD · Maven · SonarQube</td>
 </tr>
 <tr>
 <td><b>🚀 Tools & Deployment</b></td>
-<td>Git · GitHub · GitHub Actions · Postman · Visual Studio · VS Code</td>
+<td>Git · GitHub · Linux · Postman · Visual Studio · VS Code</td>
 </tr>
 <tr>
 <td><b>📊 Monitoring</b></td>
-<td>Node Exporter · Grafana · Prometheus · Alertmanager · PagerDuty</td>
+<td>Prometheus · Grafana · Alertmanager · PagerDuty · AWS CloudWatch</td>
 </tr>
 </table>
 
 ---
 
-
 ## 👨‍💻 About Me
 
-I'm **Alok Maurya**, an aspiring **Cloud & DevOps Engineer** focused on cloud infrastructure, automation, deployment, and reliable application delivery.
+I'm **Alok Maurya**, a **Cloud & DevOps Engineer** focused on AWS cloud infrastructure, automation, CI/CD, containerization, and deployment.
 
-My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Actions**. I also have a Full Stack Development background with **C#, ASP.NET Core, Node.js, Express.js, React, Next.js, and SQL/NoSQL databases**, which helps me understand application architecture, backend systems, and deployment requirements.
+My core technologies include **AWS, Linux, Terraform, Docker, Kubernetes, Ansible, Jenkins, GitHub Actions, and Argo CD**. I work with Infrastructure as Code (IaC), CI/CD pipelines, container orchestration, and GitOps.
 
-- ☁️ Explore AWS cloud services, infrastructure, and networking.
-- 🏗️ Provision and manage cloud infrastructure using Terraform (IaC).
-- 🐳 Work with Docker and containerization.
-- 🔄 Build and automate CI/CD pipelines using Jenkins and GitHub Actions.
-- 🐧 Work with Linux, shell commands, SSH, and service management.
-- 📊 Explore monitoring, observability, and infrastructure performance.
-- 🔐 Understand application security, access management, and secrets handling.
-- ⚙️ Develop backend applications and REST APIs using ASP.NET Core.
-- 🌐 Understand frontend development and full-stack application architecture.
-- 📚 Build practical projects and document my technical learning journey.
+I also have a Full Stack Development background in **C#, ASP.NET Core, React.js, Next.js, and SQL/NoSQL databases**.
+
+- ☁️ Cloud Infrastructure & AWS Services
+- 🏗️ Infrastructure as Code (Terraform)
+- ⚙️ DevOps Automation & CI/CD
+- 🐳 Docker & Kubernetes
+- 🔄 Jenkins, GitHub Actions & Argo CD
+- 🤖 Ansible & Linux Administration
+- 📊 Monitoring & Observability
 
 ---
 
@@ -131,6 +133,25 @@ My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Acti
 
 <table>
 <tr>
+<th align="left">☸️ Container Orchestration</th>
+</tr>
+<tr>
+<td>
+
+- ☸️ Kubernetes
+- 📦 Pods & ReplicaSets
+- 🚀 Deployments
+- 🌐 Services
+- ⚙️ ConfigMaps & Namespaces
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<table>
+<tr>
 <th align="left">🔨 Build Tools & Automation</th>
 </tr>
 <tr>
@@ -144,9 +165,8 @@ My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Acti
 </tr>
 </table>
 
-<br/>
-
 </td>
+
 <td width="50%" valign="top">
 
 <table>
@@ -159,6 +179,43 @@ My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Acti
 - 🔧 Jenkins
 - 🐙 GitHub Actions
 - ⚙️ CI/CD Pipelines
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<table>
+<tr>
+<th align="left">🔁 GitOps & Deployment</th>
+</tr>
+<tr>
+<td>
+
+- 🔁 GitOps Workflow
+- 🚀 Argo CD
+- 🔗 GitHub Integration
+- 🔄 Application Synchronization
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<table>
+<tr>
+<th align="left">🤖 Configuration Management</th>
+</tr>
+<tr>
+<td>
+
+- 🤖 Ansible
+- 📋 Inventory
+- 📝 Playbooks
+- 🧩 Modules
+- 🎭 Roles
 
 </td>
 </tr>
@@ -254,6 +311,8 @@ My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Acti
 </tr>
 </table>
 
+<br/>
+
 <table>
 <tr>
 <th align="left">📊 Monitoring & Observability</th>
@@ -270,7 +329,23 @@ My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Acti
 
 <br/>
 
+<table>
+<tr>
+<th align="left">☸️ Container & Orchestration</th>
+</tr>
+<tr>
+<td>
+
+- ☸️ Amazon EKS
+- 📦 Amazon ECR
+- ⚡ AWS Fargate
+
 </td>
+</tr>
+</table>
+
+</td>
+
 <td width="50%" valign="top">
 
 <table>
@@ -314,6 +389,7 @@ My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Acti
 <td>
 
 - 🔑 AWS IAM
+- 🔒 AWS Secrets Manager
 
 </td>
 </tr>
@@ -336,14 +412,28 @@ My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Acti
 </tr>
 </table>
 
+<br/>
+
+<table>
+<tr>
+<th align="left">📨 Messaging & Notifications</th>
+</tr>
+<tr>
+<td>
+
+- 📨 Amazon SQS
+- 🔔 Amazon SNS
+
+</td>
+</tr>
+</table>
+
 </td>
 </tr>
 </table>
 
 ### 📚 Currently Exploring
 
-- 📦 Amazon ECS
-- ☸️ Amazon EKS
 - ☁️ Additional AWS Services
 
 
@@ -405,7 +495,6 @@ My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Acti
 <td>
 
 - 🟥 Microsoft SQL Server
-- ☁️ Azure SQL Database
 - 🐬 MySQL
 - 🍃 MongoDB
 
@@ -429,8 +518,7 @@ My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Acti
 - 🔷 ASP.NET Core MVC
 - 🔷 ASP.NET Core Web API
 - 🧩 Entity Framework Core
-- 🟢 Node.js
-- ⚫ Express.js
+- 🟢 Node.js and Express.js
 
 </td>
 </tr>
@@ -464,7 +552,7 @@ My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Acti
 - 🎟️ JWT, Session-Based & Cookie-Based Authentication
 - 🛡️ Role-Based Access Control (RBAC)
 - 🔒 Password Hashing
-- 🚫 CSRF Protection & XSS Mitigation
+- 🛡️ Web Application Security Practices
 - 🚦 Rate Limiting
 - 🍪 Secure Cookie Configuration
 - 📁 File Upload Validation
@@ -555,14 +643,15 @@ My primary focus is on **AWS, Linux, Terraform, Docker, Jenkins, and GitHub Acti
 
 ## 📚 My Learning Journey
 
-A record of my continuous learning, hands-on practice, and technical growth through structured courses, independent study, practical implementations, and technical documentation.
+A record of my technical learning, hands-on practice, and continuous development through structured training, independent study, practical implementations, and documentation.
 
-### ☁️ Multi-Cloud & DevOps with AI
+### ☁️ Multi-Cloud & DevOps
 
-Currently pursuing structured learning in Multi-Cloud and DevOps, focusing on cloud infrastructure, automation, Infrastructure as Code, CI/CD pipelines, Linux administration, and DevOps tools. The following repositories document my practical exercises, configurations, commands, and visual learning notes.
+Completed AWS Cloud & DevOps training, covering cloud infrastructure, networking, Terraform, CI/CD, automation, and essential DevOps tools. Currently exploring Microsoft Azure and Google Cloud Platform (GCP). The following repositories document practical exercises, configurations, commands, and learning notes.
 
 - #### 🔄 CI/CD Series
-    > Exploring CI/CD concepts and automation workflows using Jenkins, GitHub Actions, Azure DevOps, and GitOps. Includes pipeline configurations, YAML workflows, automation scripts, and hands-on implementation examples.
+
+    > Completed hands-on learning of CI/CD fundamentals, GitHub Actions, and AWS integration. Exploring Jenkins, Maven, SonarQube, and deployment automation through practical workflows, YAML configurations, and implementation examples.
 
     <p>
       <a href="https://github.com/byteAlok/CICD-Series">
@@ -572,21 +661,21 @@ Currently pursuing structured learning in Multi-Cloud and DevOps, focusing on cl
 
 - #### 🏗️ Terraform using AWS
 
-    > Learning Infrastructure as Code with Terraform and AWS using HCL. Practicing infrastructure provisioning and automation for services such as EC2, S3, RDS, VPC, and IAM.
+    > Completed hands-on learning of Terraform with AWS using HCL. Covers Infrastructure as Code (IaC), infrastructure provisioning, variables, outputs, locals, state management, and AWS resources such as EC2, S3, RDS, VPC, and IAM.
 
     <p>
       <a href="https://github.com/byteAlok/Terraform-AWS">
-        <img src="https://img.shields.io/badge/Explore_Terraform_AWS-3A176B?style=flat&logo=github&logoColor=white" alt="Explore Terraform AWS"/>  
+        <img src="https://img.shields.io/badge/Explore_Terraform_AWS-3A176B?style=flat&logo=github&logoColor=white" alt="Explore Terraform AWS"/>
       </a>
     </p>
 
-- #### ⚙️ DevOps Tools & Installation Commands 
+- #### ⚙️ DevOps Tools & Installation Commands
 
     > A practical collection of installation commands and setup guides for Cloud, DevOps, and Infrastructure tools across different operating systems. Includes configurations, examples, and verification commands.
 
     <p>
       <a href="https://github.com/byteAlok/DevOps-Tools-Installation-Commands">
-        <img src="https://img.shields.io/badge/Explore_DevOps_Tools-12634F?style=flat&logo=github&logoColor=white" alt="Explore DevOps Tools"/>  
+        <img src="https://img.shields.io/badge/Explore_DevOps_Tools-12634F?style=flat&logo=github&logoColor=white" alt="Explore DevOps Tools"/>
       </a>
     </p>
 
@@ -640,9 +729,10 @@ My self-directed Full Stack Development journey, built through independent study
 
 ## 🎓 Education
 
-- **Master of Computer Applications (MCA)** — Indian Institute of Information Technology (IIIT) Ranchi *(2025–2027, Expected)*
+- **Master of Computer Applications (MCA)** — Indian Institute of Information Technology (IIIT) Ranchi *(2025 – Pursuing)*
+- **Multi-Cloud & DevOps Training** — Naresh i Technologies, Hyderabad *(Jul 2026 – Dec 2026)*
 - **Bachelor of Science (B.Sc.)** — Maharaja Suhel Dev State University, Azamgarh, Uttar Pradesh *(2025)*
-- **O Level — Information Technology** — NIELIT *(2024)*
+- **O Level – Information Technology** — NIELIT *(2024)*
 
 ---
 
@@ -668,7 +758,7 @@ My self-directed Full Stack Development journey, built through independent study
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/alokmauryaofficial">
+  <a href="https://www.linkedin.com/in/aloksde">
     <img src="https://img.shields.io/badge/💼_LinkedIn-1D3752?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
