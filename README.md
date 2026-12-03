@@ -434,8 +434,8 @@ I also have a Full Stack Development background in **C#, ASP.NET Core, React.js,
 
 ### 📚 Currently Exploring
 
-- ☁️ Additional AWS Services
-
+- ☁️ Microsoft Azure & Google Cloud Platform (GCP)
+- ⚙️ Advanced Cloud Services & Architecture
 
 <!-- <table>
 ### 🔷 Microsoft Azure
